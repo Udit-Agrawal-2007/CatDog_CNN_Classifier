@@ -52,3 +52,5 @@ cd CatDog_CNN_Classifier
 ```
 pip install -r requirements.txt
 ```
+---
+After Downloading make sure you have `Best_model.pt` file.Then Directly go to the Predict.ipynb file.
