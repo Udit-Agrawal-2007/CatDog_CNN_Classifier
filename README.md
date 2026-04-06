@@ -38,6 +38,8 @@ Clone the repository:
 ```bash
 git clone https://github.com/Udit-Agrawal-2007/CatDog_CNN_Classifier.git
 cd CatDog_CNN_Classifier
+```
+```
 pip install -r requirements.txt
 ```
 ---
