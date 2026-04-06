@@ -31,6 +31,16 @@ The project includes training, validation, and a simple script to test the model
 - **Validation Accuracy:** 78.17%
 ---
 
+## 📂 Dataset
+
+The dataset used in this project is the **Dogs vs Cats** image dataset.
+
+You can check it from Kaggle:
+👉 https://www.kaggle.com/datasets/bhavikjikadara/dog-and-cat-classification-dataset
+
+
+---
+
 ## ⚙️ Installation
 
 Clone the repository:
@@ -42,22 +52,3 @@ cd CatDog_CNN_Classifier
 ```
 pip install -r requirements.txt
 ```
----
-
-## 📂 Dataset
-
-The dataset used in this project is the **Dogs vs Cats** image dataset.
-
-You can check it from Kaggle:
-👉 https://www.kaggle.com/datasets/bhavikjikadara/dog-and-cat-classification-dataset
-
-
----
-
-## 💾 Pretrained Model
-
-If in case trained model parameters file (`Best_model.pt`) is not included in this repository due to size limitations then download it from the given link.
-👉 https:// 
-
-After downloading, place the file in the root directory of the project(In the same folder where your Predict.ipynb file is located.)
-
